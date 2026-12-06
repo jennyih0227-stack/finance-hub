@@ -1,5 +1,5 @@
 /* 誠毅傳承 · 財經判讀 PWA Service Worker */
-const CACHE = "cyc-hub-v9";
+const CACHE = "cyc-hub-v10";
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,12 +8,10 @@ const ASSETS = [
   "./cards.html",
   "./read.html",
   "./talk.html",
-  "./report.html",
   "./og-cover.png",
   "./notebooklm.html",
   "./gem.html",
   "./disclaimer.html",
-  "./brief.json",
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png",

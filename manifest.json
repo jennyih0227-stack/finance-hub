@@ -49,11 +49,6 @@
       "name": "客戶說明講稿速查",
       "short_name": "客戶講稿",
       "url": "./talk.html"
-    },
-    {
-      "name": "每日財經速報",
-      "short_name": "速報",
-      "url": "./report.html"
     }
   ]
 }
